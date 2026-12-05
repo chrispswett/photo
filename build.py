@@ -30,7 +30,7 @@ CSS = """
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--fg);
-  font:17px/1.55 Georgia,"Times New Roman",serif}
+  font:17px/1.55 Georgia,"Gibson",serif}
 a{color:inherit}
 a:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
 .wrap{max-width:1400px;margin:0 auto;padding:2.5rem 1rem 5rem}
