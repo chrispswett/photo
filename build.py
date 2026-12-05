@@ -12,7 +12,7 @@ from PIL import Image, ImageOps
 # ---- Settings ---------------------------------------------------------------
 SITE_TITLE = "Swett Archive"
 SITE_DESCRIPTION = ""
-SITE_URL = ""       # e.g. "https://yourname.github.io/my-photoblog" (no trailing slash). Enables RSS.
+SITE_URL = "https://cswett.com"       # e.g. "https://yourname.github.io/my-photoblog" (no trailing slash). Enables RSS.
 HOME_COUNT = 20     # how many photos appear on the front page
 LARGE_PX = 1600     # long edge of the main image
 THUMB_PX = 480      # long edge of archive thumbnails
@@ -33,7 +33,7 @@ body{margin:0;background:var(--bg);color:var(--fg);
   font:17px/1.55 Georgia,"Times New Roman",serif}
 a{color:inherit}
 a:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
-.wrap{max-width:880px;margin:0 auto;padding:2.5rem 1rem 5rem}
+.wrap{max-width:1600px;margin:0 auto;padding:2.5rem 1rem 5rem}
 header{display:flex;justify-content:space-between;align-items:baseline;
   gap:1rem;margin-bottom:3.5rem}
 header .title{font-size:1.1rem;text-decoration:none}
