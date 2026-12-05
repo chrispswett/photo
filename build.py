@@ -10,13 +10,13 @@ from pathlib import Path
 from PIL import Image, ImageOps
 
 # ---- Settings ---------------------------------------------------------------
-SITE_TITLE = "Photoblog"
-SITE_DESCRIPTION = "One photo at a time."
+SITE_TITLE = "Swett Archive"
+SITE_DESCRIPTION = ""
 SITE_URL = ""       # e.g. "https://yourname.github.io/my-photoblog" (no trailing slash). Enables RSS.
 HOME_COUNT = 20     # how many photos appear on the front page
 LARGE_PX = 1600     # long edge of the main image
 THUMB_PX = 480      # long edge of archive thumbnails
-JPEG_QUALITY = 82
+JPEG_QUALITY = 91
 # -----------------------------------------------------------------------------
 
 ROOT = Path(__file__).parent
